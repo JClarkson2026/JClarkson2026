@@ -1,16 +1,14 @@
-## Hi there 👋
+![mainHeader](mainHeader.jpg)
 
-<!--
-**JClarkson2026/JClarkson2026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
+# Hi, I'm Jac~~ob~~ Clarkson
+---
 
-Here are some ideas to get you started:
+## Get-to-know
+I'm an aspiring Computer Science 🛁 major.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications
+* General Employability / Soft Skills
+    * ***Accredited by Majorclarity in 2023***
+* Virtual Etiquette
+    * ***Accredited by Majorclarity in 2023***
